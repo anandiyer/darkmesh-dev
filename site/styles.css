@@ -1,0 +1,97 @@
+
+:root {
+  --bg-0: #071018;
+  --bg-1: #0e1d2b;
+  --text: #e7f5ff;
+  --muted: #8fb0c2;
+  --cyan: #47d4ff;
+  --amber: #ffb74d;
+  --line: rgba(71, 212, 255, 0.2);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  background: radial-gradient(circle at 10% 0%, #17344c, var(--bg-0) 45%), linear-gradient(135deg, var(--bg-0), var(--bg-1));
+  color: var(--text);
+}
+
+.container {
+  width: min(1080px, 92vw);
+  margin: 40px auto 80px;
+}
+
+.hero h1 {
+  margin: 10px 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.hero p { color: var(--muted); max-width: 760px; }
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--cyan);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 26px 0;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  background: rgba(7, 16, 24, 0.55);
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.metric {
+  margin: 8px 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 2rem;
+  color: var(--cyan);
+}
+
+.explain {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.explain ol { margin: 0; padding-left: 20px; color: var(--muted); }
+.explain li { margin: 8px 0; }
+
+.tableWrap {
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.tableWrap h3 { margin: 0; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 16px; border-bottom: 1px solid rgba(143, 176, 194, 0.15); }
+
+th {
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.status-active { color: var(--cyan); }
+.status-stale { color: var(--amber); }

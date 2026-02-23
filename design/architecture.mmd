@@ -1,0 +1,8 @@
+
+flowchart LR
+  Browser["Public/Admin Browser"] --> Web["darkmesh.dev Web App"]
+  Web --> API["Server API /api/network/*"]
+  API --> RelayHealth["Relay /darkmesh/relay/health"]
+  API --> RelayNodes["Relay /darkmesh/relay/nodes"]
+  API --> Compute["Compute active/stale"]
+  Compute --> Web
